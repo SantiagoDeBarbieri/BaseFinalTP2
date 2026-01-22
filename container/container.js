@@ -1,9 +1,9 @@
-import Controller from '../controller/Controller.js';
-import Service from '../service/Service.js';
-import Dao from '../Dao/Dao.js';
+import SondaController from '../controller/SondaController.js';
+import SondaService from '../service/SondaService.js';
+import SondaDao from '../Dao/SondaDao.js';
 
-const dao = new Dao();
-const service = new Service(dao);
-const controller = new Controller(service);
+const sondaDao = new SondaDao();
+const sondaService = new SondaService(sondaDao);
+const sondaController = new SondaController(sondaService);
 
-export default controller;
+export default sondaController;
